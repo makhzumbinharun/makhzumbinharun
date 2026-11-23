@@ -35,8 +35,8 @@
 ### Tools
 ![Git](https://skillicons.dev/icons?i=git)
 ![GitHub](https://skillicons.dev/icons?i=github)
+![CMake](https://skillicons.dev/icons?i=cmake)
 ![VS Code](https://skillicons.dev/icons?i=vscode)
-
 
 ![Adobe Illustrator](https://skillicons.dev/icons?i=illustrator&theme=dark&perline=15)
 ![Adobe Premiere Pro](https://skillicons.dev/icons?i=premiere&theme=dark&perline=15)
@@ -44,6 +44,7 @@
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
 ![Netlify](https://skillicons.dev/icons?i=netlify)
+![Vercel](https://skillicons.dev/icons?i=vercel)
 ![Figma](https://skillicons.dev/icons?i=figma)
 ![Notion](https://skillicons.dev/icons?i=notion&theme=dark&perline=15)
 
